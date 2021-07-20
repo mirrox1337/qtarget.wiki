@@ -2,15 +2,14 @@
 
 qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things you need to do.
 
-    1. Drop qtarget and PolyZone into your resources folder.
-    2. Add the following to your server.cfg:
+   1. Drop qtarget and PolyZone into your resources folder.
+   2. Add the following to your server.cfg:
 ```
 ensure PolyZone
 ensure qtarget
 ```
-    3. Add the following snippet to the BOTTOM of qb-core\imports.lua:
-
-```
+   3. Add the following snippet to the BOTTOM of qb-core\imports.lua:
+```lua
 ------------------------------------------------------------------------
 -- SHARED
 ------------------------------------------------------------------------
@@ -40,4 +39,5 @@ ClearInterval = function(name)
 	Intervals[name].interval = -1
 end
 ```
-4. As long as the dependencies have been met, and you followed these instructions properly, you should now have qtarget running on your server.
+   4. As long as the dependencies have been met, and you followed these instructions properly, you should now have qtarget running on your server.
+
