@@ -4,10 +4,10 @@ qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things yo
 
     1. Drop qtarget and PolyZone into your resources folder.
     2. Add the following to your server.cfg:
-
-`ensure PolyZone`
-`ensure qtarget`
-
+```
+ensure PolyZone
+ensure qtarget
+```
     3. Add the following snippet to the BOTTOM of qb-core\imports.lua:
 
 ```
