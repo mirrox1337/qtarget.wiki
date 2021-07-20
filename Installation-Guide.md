@@ -38,6 +38,3 @@ qtarget is almost drag and drop, but there are couple of REALLY SIMPLE things yo
 `ClearInterval = function(name)`
 	`Intervals[name].interval = -1`
 `end`
-
-    4. As long as the dependencies have been met, and you followed these instructions properly, you should now have qtarget running on your server.
-
