@@ -7,7 +7,7 @@ qTarget is a FiveM interaction / targeting solution that allows you to hold a ke
 Features
 
     Support for Objects, PolyZones, EntityZones, and Entities
-        Future support planned for: Players, Peds, Vehicles, VehicleBones
+    Future support planned for: Players, Peds, Vehicles, VehicleBones
     Passes data through to the event that is executed
     Utilizes canInteract(), a function you can define for each individual option to determine whether or not that option should be visible.
     Utilizes required_item, which hooks into linden_inventory to check if you have an item before showing the option.
